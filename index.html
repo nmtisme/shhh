@@ -320,7 +320,7 @@ body.ca #title{animation:none;text-shadow:-2px 0 rgba(255,60,90,.6),2px 0 rgba(8
 
   <section id="letter">
     <h2 class="reveal">Có một bức thư nhỏ</h2>
-    <p class="reveal" style="opacity:.7">Em ấn vào đi.</p>
+    <p class="reveal" style="opacity:.7">Em ấn vào và đọc thật kĩ nha.</p>
     <div class="env reveal" id="env">
       <div class="back"></div><div class="paper" id="paper"></div><div class="flap"></div><div class="front"></div><div class="seal">❤</div>
     </div>
@@ -328,13 +328,13 @@ body.ca #title{animation:none;text-shadow:-2px 0 rgba(255,60,90,.6),2px 0 rgba(8
 
   <section id="memories">
     <h2 class="reveal">Vài khoảnh khắc nhỏ</h2>
-    <p class="reveal" style="opacity:.7">Em ấn vào các bức ảnh đi.</p>
+    <p class="reveal" style="opacity:.7">Em ấn vào các bức ảnh đi, có điều bất ngờ ở mặt sau đấy.</p>
     <div class="wire reveal" id="wire"></div>
   </section>
 
   <section id="jar">
     <h2 class="reveal">Túi quà của ông già Noel</h2>
-    <p class="reveal" style="opacity:.7">Em mở đi.</p>
+    <p class="reveal" style="opacity:.7">Túi đang chờ em mở kìa, em mở đi.</p>
     <div class="sky" id="sky"><button class="sack" id="sack" aria-label="Mở túi quà của ông già Noel"><svg viewBox="0 0 160 170" aria-hidden="true"><ellipse cx="80" cy="163" rx="56" ry="6" fill="#0007"/><path d="M38 62C6 100 6 150 44 158c22 5 50 5 72 0 38-8 38-58 6-96z" fill="#b8282d"/><path d="M50 92c-8 24-6 46 8 58" stroke="#e8606a" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/><ellipse cx="80" cy="62" rx="46" ry="12" fill="#f6f1e6"/><ellipse cx="80" cy="62" rx="37" ry="8" fill="#3a0b0e"/><path class="cap" d="M40 63Q80 24 120 63Q80 77 40 63z" fill="#c9323a"/><g class="bow"><circle cx="66" cy="50" r="9" fill="#F4D35E"/><circle cx="94" cy="50" r="9" fill="#F4D35E"/><circle cx="80" cy="53" r="6" fill="#b08a1e"/></g></svg></button></div>
     <p id="sackHint"></p>
     <div class="glass" id="note">…</div>
@@ -367,8 +367,8 @@ body.ca #title{animation:none;text-shadow:-2px 0 rgba(255,60,90,.6),2px 0 rgba(8
    ===================================================================== */
 const CONFIG = {
   herName: "Bông",            // tên/biệt danh người ấy
-  myName: "Con gà",               // tên/biệt danh của bạn
-  pageTitle: "Có một người nghĩ đến em...",
+  myName: "Con gà Tiến",               // tên/biệt danh của bạn
+  pageTitle: "Ai đó đang nghĩ đến em...",
   greeting: "Merry Christmas",  // dòng chữ chào (đứng trước tên người ấy)
   gateText: "Có một món quà nhỏ dành cho em",
   targetDate: "2026-12-24T18:00:00", // giờ đếm ngược tới đêm Noel (YYYY-MM-DDTHH:mm:ss)
@@ -394,23 +394,23 @@ const CONFIG = {
 
   // Những câu trong lọ sao (3 đến 5 câu)
   secretNotes: [
-    "Người đang đọc rất đáng yêu.",
-    "Người đọc đang đeo kính.",
-    "Ngại quá ngại quá.",
-    "Hết ý tưởng dồi khong biết viết gì.",
-    "Đố em đọc được dòng chữ này."
+    "Ai đó ngồi trước màn hình thật là đáng yêu.",
+    "Em đọc nhanh nhanh lên dồi tắt đi nhá, anh ngại lắm dồi đấy.",
+    "Hình như anh có vấn đề dồi, bình thường anh có làm mấy cái sến sến như này đâu nhỉ.",
+    "Nãy ông già Noel bảo anh là năm nay em ngoan lắm, mà hình như là ông nhầm người dồi, Bông của anh rõ là tinh nghịch mà.",
+    "Em đang cười nãy giờ đúm khong, anh biết mà, hôm nào em cũng cười như này thì quá tuyệt vời dồi."
   ],
 
-  sackHint: "Chạm vào chiếc túi",              // dòng gợi ý trước khi mở túi
-  sackOpened: "Chạm vào từng ngôi sao nhé",     // dòng gợi ý sau khi túi mở
+  sackHint: "Chạm vào chiếc túi đi nào",              // dòng gợi ý trước khi mở túi
+  sackOpened: "Chạm vào từng ngôi sao đi nào",     // dòng gợi ý sau khi túi mở
   // Chữ trên nút "tiếp tục" ở từng cảnh (theo thứ tự: chào, thư, kỷ niệm, túi quà, câu hỏi cuối)
   nextLabels: ["Mở bức thư", "Xem kỷ niệm", "Túi quà bí mật", "Còn một điều nữa", ""],
   musicUrl: "./music.mp3",      // file nhạc cùng thư mục hoặc link online (.mp3)
 
-  question: "Hết dồi, em có thích khong?",
-  yesText: "Đương nhiên là có dồi.",
-  noText: "Chả thèm.",
-  noTeases: ["Ơ kìa, chọn lại đi", "Nút này bị đóng băng rồi", "Thôi đừng ngại", "Bấm nút bên kia đi mà", "Nút này hết pin rồi"],
+  question: "Làm gì còn điều nào nữa, hết dồi còn đâu, em có thích món quà này khong nhỉ? (em thử chê xem nào)",
+  yesText: "Đương nhiên là có dồi",
+  noText: "Chê nha",
+  noTeases: ["Ơ kìa, em chọn lại đi", "Nút này có vấn đề dồi", "Nút này đang bảo trì", "Bấm nút bên kia đi mà", "Nút này ngừng hoạt động dồi"],
   popupText: "Vậy chốt là em thích nha.",
 
   // Bảng màu (đổi hex để đổi tông cả trang)
